@@ -10,8 +10,13 @@ You will also need to enable the module "The Furnace" in the same way. This allo
 Once that is done, you will notice an error displayed at the top. These are the rollable tables that you will need to make, or reconfigure to use your own:  
 ![Rollable Tables](https://imgur.com/0Wxo8UY.png)
 
-If you would like to use the default table names these are:
-Coast,Jungle: No Undead,Jungle: Lesser Undead,Jungle: Greater Undead,Mountains,River,Ruins,Swamp,Wasteland
+If you would like to use the default table names these are:  
+Coast,Jungle: No Undead,Jungle: Lesser Undead,Jungle: Greater Undead,Mountains,River,Ruins,Swamp,Wasteland  
+
+If you want to use your own, you can put a comma separated list of encounter tables you already have in the module settings. For example:  
+Exotic Beasts,Farm Animals,Friendly Crabs,Common Snow Beasts  
+
+Just make sure whatever you put in the settings matches up with the names of your tables!
 
 These are encounter tables that you will have to provide. Someday I might make some basic encounter tables to include in this module, but I don't have the time right now to come up with SRD encounter tables. All tables will need to be made in the tables tab:  
 ![Tables in Tab](https://imgur.com/jiZQf6P.png)
