@@ -13,7 +13,7 @@ Once that is done, you will notice an error displayed at the top. These are the 
 If you would like to use the default table names these are:
 Coast,Jungle: No Undead,Jungle: Lesser Undead,Jungle: Greater Undead,Mountains,River,Ruins,Swamp,Wasteland
 
-These are encounter tables that you will have to provide. Someday I might make some basic encounter tables to include in this module, but I don't have the time right now to come up with SRD encounter tables. All tables will need to be made in the tables tab:
+These are encounter tables that you will have to provide. Someday I might make some basic encounter tables to include in this module, but I don't have the time right now to come up with SRD encounter tables. All tables will need to be made in the tables tab:  
 ![Tables in Tab](https://imgur.com/jiZQf6P.png)
 
 When you make your roll table, you can put the DC for the survival check in the description (make sure to only include a number) or it will just default to 10. Roll tables are pretty simple to make:  
