@@ -7,8 +7,7 @@ First things first, you will need to install the module and enable it in your wo
 
 You will also need to enable the module "The Furnace" in the same way. This allows us to run macros asynchronously.
 
-Once that is done, you will notice an error displayed at the top. These are the rollable tables that you will need to make, or reconfigure to use your own:
-
+Once that is done, you will notice an error displayed at the top. These are the rollable tables that you will need to make, or reconfigure to use your own:  
 ![Rollable Tables](https://imgur.com/0Wxo8UY.png)
 
 If you would like to use the default table names these are:
